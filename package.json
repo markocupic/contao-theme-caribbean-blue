@@ -17,7 +17,7 @@
     "devDependencies": {
         "@babel/preset-env": "^7.16",
         "@fontsource-variable/archivo": "^5.3",
-        "@symfony/webpack-encore": "^6.0",
+        "@symfony/webpack-encore": "^7.2",
         "autoprefixer": "^10.5",
         "core-js": "^3.49",
         "css-loader": "^7.1",
